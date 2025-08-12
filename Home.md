@@ -33,8 +33,8 @@ This Wiki is intended for developers and contributors. It provides:
 
 ## Contributing
 
-We welcome collaboration! Whether you're fixing bugs, improving performance, or adding new features, check out the [Developer Guide](Developer-Guide) to get started.
+We welcome collaboration! Whether you're fixing bugs, improving performance, or adding new features, check out the [Developer Guide](https://github.com/cbeier-studio/xolmis_mobile/wiki/Developer-Guide) to get started.
 
 ---
 
-Ready to explore? Start with the [Architecture](Architecture) page to understand how Xolmis Mobile is built.
+Ready to explore? Start with the [Architecture](https://github.com/cbeier-studio/xolmis_mobile/wiki/Architecture) page to understand how Xolmis Mobile is built.
