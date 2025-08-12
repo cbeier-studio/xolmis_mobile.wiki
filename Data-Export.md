@@ -38,3 +38,32 @@ sheet.appendRow(['001', 'Tyrannus melancholicus', 'Fledged']);
 # Permissions
 
 Ensure `WRITE_EXTERNAL_STORAGE` is granted on Android before saving files externally.
+
+# Integration with Xolmis Desktop
+
+[Xolmis Desktop](https://github.com/cbeier-studio/Xolmis) is a complementary application designed to manage, analyze, and visualize ornithological data collected in the field using Xolmis Mobile.
+
+## Workflow
+
+1. **Export from Mobile**: Users export data (e.g., inventories, specimens, journal entries) in JSON format.
+2. **Import into Desktop**: Xolmis Desktop reads these files and integrates them into its local database for further processing.
+3. **Analysis and Reporting**: Desktop users can generate reports, perform statistical analysis, and visualize data on maps.
+
+## File Compatibility
+
+Mobile Format | Desktop Support
+--- | ---
+`.json` | ✔️ Recommended and fully supported
+`.csv` | ✔️ Fully supported
+`.xlsx` | ✔️ Supported via spreadsheet parser
+
+## Benefits
+
+- Enables offline fieldwork with mobile devices and centralized analysis on desktop.
+- Facilitates collaboration between field researchers and data analysts.
+- Reduces manual transcription and improves data integrity.
+
+## Notes
+
+- Ensure exported files are properly named and structured for seamless import.
+- Future versions may support direct sync between mobile and desktop via shared cloud storage or local network.
