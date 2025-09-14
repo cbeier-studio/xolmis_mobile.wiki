@@ -10,6 +10,7 @@ Format | Use Case
 CSV | Spreadsheet analysis, data import
 Excel | Rich formatting, multi-sheet exports
 JSON | Xolmis Desktop interoperability
+KML | Plot coordinates on a map
 
 # Export Services
 
