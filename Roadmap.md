@@ -9,7 +9,7 @@ This roadmap outlines the planned features, improvements, and long-term vision f
 - [x] Nest monitoring module
 - [x] Specimen cataloging
 - [x] Field journal
-- [x] CSV, Excel and JSON data export
+- [x] CSV, Excel, JSON and KML data export
 - [x] Camera integration for photo attachments
 - [x] Local notifications and reminders
 - [x] Basic statistics
@@ -29,7 +29,6 @@ Data backup and restore | 🔄 In progress | v1.1.0
 - Captures and measurements module
 - New types of inventories: Distance and Spot-mapping
 - Timeline chart for nests
-- KML data export
 - Export attached images with data
 - Export field journal entries
 
@@ -43,9 +42,9 @@ Data backup and restore | 🔄 In progress | v1.1.0
 
 Version | Focus | ETA
 --- | --- | ---
-v1.1.0 | Localization + Data backup | Q3 2025
-v1.2.0 | Parental care + Timeline chart | Q4 2025
-v1.3.0 | Captures module + Data export | Q1 2026
+v1.1.0 | Localization + Data backup | Q1 2026
+v1.2.0 | Parental care + Timeline chart | Q2 2026
+v1.3.0 | Captures module + Data export | Q3 2026
 
 # Community Feedback
 
