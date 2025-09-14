@@ -16,6 +16,7 @@ Package | Purpose
 `permission_handler` | Runtime permissions
 `csv` | CSV export
 `excel` | Excel file generation
+`geoxml` | GPX and KML file generation
 
 # Localization
 
