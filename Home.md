@@ -27,8 +27,7 @@ This Wiki is intended for developers and contributors. It provides:
 
 - Built with **Flutter** and **Dart**
 - Uses **SQLite** for local data persistence
-- Supports **CSV**, **Excel**, and **Markdown** exports
-- Integrates with **WorkManager** for background tasks
+- Supports **CSV**, **Excel**, **JSON** and **KML** exports
 - Handles **local notifications**, **permissions**, and **geolocation**
 
 ## Contributing
