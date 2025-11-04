@@ -14,6 +14,7 @@ This roadmap outlines the planned features, improvements, and long-term vision f
 - [x] Local notifications and reminders
 - [x] Basic statistics
 - [x] Localization in English and Portuguese
+- [x] Data backup and restore
 
 # In Progress
 
@@ -21,13 +22,12 @@ Feature | Status | Target Release
  --- | --- | ---
 Species search by country | 🔄 In progress | v1.1.0
 Spanish localization | 🔄 In progress | v1.1.0
-Data backup and restore | 🔄 In progress | v1.1.0
 
 # Planned Features
 
 - Parental care module
 - Captures and measurements module
-- New types of inventories: Distance and Spot-mapping
+- New types of inventories: Spot-mapping
 - Timeline chart for nests
 - Export attached images with data
 - Export field journal entries
