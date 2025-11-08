@@ -7,13 +7,26 @@ This page outlines the technical structure of Xolmis Mobile, including folder or
 
 ```
 lib/ 
-├── core/               # Shared utilities, constants, and base classes 
 ├── data/               # Models, repositories, and data sources 
-├── features/           # Feature-specific modules (e.g., nests, specimens) 
-├── localization/       # i18n setup and translations 
+|   ├── database/       # Database helper and data access objects 
+|   |   └── daos/       # Data access objects 
+|   └── models/         # Data models 
+├── generated/          # Generated files of translations 
+├── l10n/               # i18n setup and translations 
+├── providers/          # Background tasks, notifications, permissions 
+├── screens/            # Screens and dialogs 
+|   ├── images/       
+|   ├── inventory/        
+|   ├── journal/        
+|   ├── nest/       
+|   ├── settings/       
+|   ├── specimen/       
+|   └── statistics/       
 ├── services/           # Background tasks, notifications, permissions 
-├── ui/                 # Widgets, screens, and UI components 
-└── main.dart           # App entry point
+├── utils/              # Shared utilities, constants 
+├── widgets/            # Widgets and UI components 
+├── main.dart           # App entry point
+└── main_screen.dart    # App main screen
 ```
 
 # State Management
@@ -23,7 +36,7 @@ Xolmis uses **Provider** for dependency injection and state management. Each fea
 # Data Layer
 
 - **Local Database**: SQLite via `sqflite`
-- **Repositories**: Abstract data access for each module
+- **Data Access Objects (DAOs)**: Data access for each module
 - **Models**: Plain Dart classes with `fromJson` / `toJson` methods
 
 # Modular Design
@@ -31,7 +44,7 @@ Xolmis uses **Provider** for dependency injection and state management. Each fea
 Each feature is self-contained:
 - UI components
 - Data models
-- Repository
+- Data Access Objects
 - State management
 
 This makes it easy to maintain and scale the app.
