@@ -7,9 +7,10 @@ This page outlines the technical structure of Xolmis Mobile, including folder or
 
 ```
 lib/ 
+├── core/               # Constants, enums and global variables 
 ├── data/               # Models, repositories, and data sources 
-|   ├── database/       # Database helper and data access objects 
-|   |   └── daos/       # Data access objects 
+|   ├── daos/           # Data access objects 
+|   ├── database/       # Database helpers 
 |   └── models/         # Data models 
 ├── generated/          # Generated files of translations 
 ├── l10n/               # i18n setup and translations 
