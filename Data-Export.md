@@ -46,7 +46,7 @@ Ensure `WRITE_EXTERNAL_STORAGE` is granted on Android before saving files extern
 
 ## Workflow
 
-1. **Export from Mobile**: Users export data (e.g., inventories, specimens, journal entries) in JSON format.
+1. **Export from Mobile**: Users export data (e.g., inventories, nests, specimens) in JSON format.
 2. **Import into Desktop**: Xolmis Desktop reads these files and integrates them into its local database for further processing.
 3. **Analysis and Reporting**: Desktop users can generate reports, perform statistical analysis, and visualize data on maps.
 
@@ -57,6 +57,7 @@ Mobile Format | Desktop Support
 `.json` | ✔️ Recommended and fully supported
 `.csv` | ✔️ Fully supported
 `.xlsx` | ✔️ Supported via spreadsheet parser
+`.kml` | ✔️ Supported for points
 
 ## Benefits
 
