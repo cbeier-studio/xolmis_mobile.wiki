@@ -15,12 +15,13 @@ This roadmap outlines the planned features, improvements, and long-term vision f
 - [x] Basic statistics
 - [x] Localization in English and Portuguese
 - [x] Data backup and restore
+- [x] Species search by country
 
 # In Progress
 
 Feature | Status | Target Release
  --- | --- | ---
-Species search by country | 🔄 In progress | v1.1.0
+Responsive layout | 🔄 In progress | v1.1.0
 Spanish localization | 🔄 In progress | v1.1.0
 
 # Planned Features
