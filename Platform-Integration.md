@@ -26,20 +26,6 @@ await flutterLocalNotificationsPlugin.show(
 );
 ```
 
-# Background Tasks
-
-Uses `workmanager` for periodic background sync and reminders.
-
-## Example
-
-```dart
-Workmanager().registerPeriodicTask(
-  'syncTask',
-  'syncData',
-  frequency: Duration(hours: 6),
-);
-```
-
 # Geolocation
 
 Uses `geolocator` to capture GPS coordinates for nests and observations.
