@@ -12,7 +12,6 @@ Package | Purpose
 `path_provider` | File system access
 `intl` | Localization
 `flutter_local_notifications` | Notifications
-`workmanager` | Background tasks
 `permission_handler` | Runtime permissions
 `csv` | CSV export
 `excel` | Excel file generation
