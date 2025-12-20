@@ -10,7 +10,7 @@
 # Layout and Responsiveness
 
 - Interfaces must be **responsive** and adapt to different screen sizes and orientations.
-- Use **adaptive navigation patterns** (e.g., bottom navigation on mobile, navigation rail on tablets).
+- Use **adaptive navigation patterns** (e.g., navigation drawer on mobile, navigation rail on tablets).
 - Ensure accessibility by supporting large text sizes and screen readers.
 
 # Navigation
