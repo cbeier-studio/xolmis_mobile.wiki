@@ -18,10 +18,10 @@ The app is optimized for offline use and structured data entry, aiming to replac
 
 This Wiki is intended for developers and contributors. It provides:
 
-- Technical architecture and folder structure
-- Details on each module and feature
-- Guides for exporting data and integrating with native platforms
-- Setup instructions and contribution guidelines
+- Technical [architecture](https://github.com/cbeier-studio/xolmis_mobile/wiki/Architecture) and folder structure
+- Details on each [module and feature](https://github.com/cbeier-studio/xolmis_mobile/wiki/Features-and-Modules)
+- Guides for [exporting data](https://github.com/cbeier-studio/xolmis_mobile/wiki/Data-Export) and [integrating with native platforms](https://github.com/cbeier-studio/xolmis_mobile/wiki/Platform-Integration)
+- [Setup instructions](https://github.com/cbeier-studio/xolmis_mobile/wiki/Developer-Guide) and contribution guidelines
 
 ## Project Highlights
 
