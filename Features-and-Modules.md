@@ -7,10 +7,11 @@ Xolmis Mobile is organized into modular features, each designed to handle a spec
 
 - Record inventory metadata
 - Record species observed or detections
-- Record vegetation data
+- Record vegetation data, with support for photo attachments
 - Record weather data
+- Filter inventories by date, type, locality, observer, and species
 - Export to CSV, Excel, JSON or KML
-- View species accumulation curve
+- View species per inventory report
 - View statistics of selected inventories
 - Import inventories from JSON file
 
@@ -19,27 +20,36 @@ Xolmis Mobile is organized into modular features, each designed to handle a spec
 - Record nest metadata
 - Record nest revisions
 - Record eggs with measurements
-- Monitor parental care at the nest
 - Supports photo attachments on nest revisions and eggs
+- Filter nests by date, nest fate, species, locality, and observer
+- Export to CSV, Excel, JSON or KML
+- View statistics of selected nests
+- Import nests from JSON file
 
 # Specimens
 
 - Catalog collected specimens
 - Support photo attachments
-- Exportable for lab analysis
+- Filter specimens by date, species, locality, and observer
+- Export to CSV, Excel, JSON or KML
+- View statistics of selected specimens
+- Import specimens from JSON file
 
 # Field Journal
 
-- Free-form notes with Markdown-like support
-- Tag entries by location and date
-- Export as Markdown or PDF (planned)
+- Text notes with Markdown-like support
+- Support inline images
+- Add GPS coordinates in the text
+- Filter notes by date and observer
 
 # Statistics
 
-- Basic visualizations (counts, trends)
-- Filter by species
+- General statistics of all database records
+- Statistics by species
 
-# Utilities
+# Other features
 
 - Local notifications for reminders
 - Permission handling for camera, location, storage
+- Temporary files automatic cleanup
+- Data backup and restore
