@@ -3,6 +3,8 @@
 
 This roadmap outlines the planned features, improvements, and long-term vision for Xolmis Mobile.
 
+For detailed and up to date roadmap, see [Milestones](https://github.com/cbeier-studio/xolmis_mobile/milestones).
+
 # Completed
 
 - [x] Species inventory module
@@ -16,22 +18,18 @@ This roadmap outlines the planned features, improvements, and long-term vision f
 - [x] Localization in English and Portuguese
 - [x] Data backup and restore
 - [x] Species search by country
-
-# In Progress
-
-Feature | Status | Target Release
- --- | --- | ---
-Responsive layout | 🔄 In progress | v1.1.0
-Spanish localization | 🔄 In progress | v1.1.0
+- [x] Improved data filtering
+- [x] Responsive layout
 
 # Planned Features
 
 - Parental care module
-- Captures and measurements module
+- Banding and captures module
 - New types of inventories: Spot-mapping
 - Timeline chart for nests
 - Export attached images with data
 - Export field journal entries
+- Spanish translations
 
 # Experimental Ideas
 
@@ -43,9 +41,9 @@ Spanish localization | 🔄 In progress | v1.1.0
 
 Version | Focus | ETA
 --- | --- | ---
-v1.1.0 | Localization + Data backup | Q1 2026
-v1.2.0 | Parental care + Timeline chart | Q2 2026
-v1.3.0 | Captures module + Data export | Q3 2026
+v1.1.0 | Banding and captures | Q3 2026
+v1.2.0 | Parental care + Timeline chart | Q4 2026
+v1.3.0 | Export attachments | Q1 2027
 
 # Community Feedback
 
