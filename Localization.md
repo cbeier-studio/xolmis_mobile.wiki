@@ -53,6 +53,7 @@ This creates `S.dart` with localized getters.
 
 ```dart
 Text(S.of(context).exportSuccess);
+Text(S.current.exportSuccess);
 ```
 
 # Locale Resolution
