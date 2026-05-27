@@ -47,9 +47,21 @@ Xolmis Mobile is organized into modular features, each designed to handle a spec
 - General statistics of all database records
 - Statistics by species
 
+# Settings
+
+- Default observer
+- Default country species list
+- Inventory default limits
+- Inventory missing data reminders
+- Import and export settings
+- Default start module
+- Appearance/theme
+- About the app
+- Link for feedback
+- Data backup and restore
+
 # Other features
 
 - Local notifications for reminders
 - Permission handling for camera, location, storage
 - Temporary files automatic cleanup
-- Data backup and restore
