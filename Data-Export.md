@@ -11,10 +11,12 @@ CSV | Spreadsheet analysis, data import
 Excel | Rich formatting, multi-sheet exports
 JSON | Xolmis Desktop interoperability
 KML | Plot coordinates on a map
+Plain text | Text without formatting for notes
+Markdown | Plain text with markup formatting for notes
 
 # Export Services
 
-Each module (e.g., Inventories, Nests) has its own export service located in `lib/services/export/`.
+Each module (e.g., Inventories, Nests) has its own export service located in `lib/utils/export_utils.dart`.
 
 ## Example: CSV Export
 
