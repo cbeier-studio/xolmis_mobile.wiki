@@ -32,6 +32,21 @@ flutter pub run intl_utils:generate
 flutter run
 ```
 
+## 5. Build the app
+
+### Android
+
+```bash
+flutter build apk --release
+flutter build appbundle --release
+```
+
+### iOS/iPadOS
+
+```bash
+flutter build ipa --release
+```
+
 # Testing
 
 Run unit and widget tests:
