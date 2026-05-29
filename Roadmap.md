@@ -12,6 +12,7 @@ For detailed and up to date roadmap, see [Milestones](https://github.com/cbeier-
 - [x] Specimen cataloging
 - [x] Field journal
 - [x] CSV, Excel, JSON and KML data export
+- [x] Export notes to plain text, Markdown, Word and JSON
 - [x] Camera integration for photo attachments
 - [x] Local notifications and reminders
 - [x] Basic statistics
@@ -28,7 +29,6 @@ For detailed and up to date roadmap, see [Milestones](https://github.com/cbeier-
 - New types of inventories: Spot-mapping
 - Timeline chart for nests
 - Export attached images with data
-- Export field journal entries
 - Spanish translations
 
 # Experimental Ideas
