@@ -41,6 +41,7 @@ Xolmis Mobile is organized into modular features, each designed to handle a spec
 - Support inline images
 - Add GPS coordinates in the text
 - Filter notes by date and observer
+- Export to plain text, Markdown, Word or JSON
 
 # Statistics
 
@@ -49,16 +50,17 @@ Xolmis Mobile is organized into modular features, each designed to handle a spec
 
 # Settings
 
-- Default observer
-- Default country species list
-- Inventory default limits
-- Inventory missing data reminders
-- Import and export settings
 - Default start module
 - Appearance/theme
+- Country of species search
+- Default observer
+- Inventory limits
+- Inventory defaults
+- Inventory missing data reminders
+- Import and export settings
+- Data backup and restore
 - About the app
 - Link for feedback
-- Data backup and restore
 
 # Other features
 
