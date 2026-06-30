@@ -40,8 +40,9 @@ Xolmis Mobile is organized into modular features, each designed to handle a spec
 - Text notes with Markdown-like support
 - Support inline images
 - Add GPS coordinates in the text
-- Filter notes by date and observer
+- Filter notes by date, observer, and tag
 - Export to plain text, Markdown, Word or JSON
+- Import notes from JSON file (inline images not included)
 
 # Statistics
 
