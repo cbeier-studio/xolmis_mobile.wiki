@@ -9,10 +9,11 @@ Format | Use Case
 --- | ---
 CSV | Spreadsheet analysis, data import
 Excel | Rich formatting, multi-sheet exports
-JSON | Xolmis Desktop interoperability
-KML | Plot coordinates on a map
+JSON | Xolmis Mobile/Desktop interoperability
+KML | Export coordinates to plot them on a map
 Plain text | Text without formatting for notes
 Markdown | Plain text with markup formatting for notes
+Word | Rich text document for notes
 
 # Export Services
 
@@ -51,15 +52,6 @@ Ensure `WRITE_EXTERNAL_STORAGE` is granted on Android before saving files extern
 1. **Export from Mobile**: Users export data (e.g., inventories, nests, specimens) in JSON format.
 2. **Import into Desktop**: Xolmis Desktop reads these files and integrates them into its local database for further processing.
 3. **Analysis and Reporting**: Desktop users can generate reports, perform statistical analysis, and visualize data on maps.
-
-## File Compatibility
-
-Mobile Format | Desktop Support
---- | ---
-`.json` | ✔️ Recommended and fully supported
-`.csv` | ✔️ Fully supported
-`.xlsx` | ✔️ Supported via spreadsheet parser
-`.kml` | ✔️ Supported for points
 
 ## Benefits
 
