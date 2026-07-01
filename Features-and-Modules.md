@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page is under review and may contain incorrect information.
-
 Xolmis Mobile is organized into modular features, each designed to handle a specific aspect of field data collection.
 
 # Inventories
