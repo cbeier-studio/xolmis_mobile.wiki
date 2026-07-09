@@ -20,19 +20,35 @@ Ensure you have Flutter installed. Then run:
 flutter pub get
 ```
 
-## 3. Generate Localization Files
+## 3. Sign the app
+
+To compile Android App Bundles you will need to [sign the app](https://developer.android.com/studio/publish/app-signing).
+
+Put the upload key file generated while signing the app in the following folder: `android/app`
+
+Create a `key.properties` file in the `android` folder with the following content:
+
+```
+properties
+storePassword=yourPassword
+keyPassword=yourPassword
+keyAlias=yourAlias
+storeFile=yourUploadKeyFileName
+```
+
+## 4. Generate Localization Files
 
 ```bash
 flutter pub run intl_utils:generate
 ```
 
-## 4. Run the App
+## 5. Run the App
 
 ```bash
 flutter run
 ```
 
-## 5. Build the app
+## 6. Build the app
 
 ### Android
 
