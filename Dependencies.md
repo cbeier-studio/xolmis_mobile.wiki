@@ -11,7 +11,6 @@ Package | Purpose
 `sqflite` | Local database (SQLite)
 `path_provider` | File system access
 `intl` | Localization
-`intl_utils` | Localization tools
 `flutter_local_notifications` | Notifications
 `permission_handler` | Runtime permissions
 `shared_preferences` | Simple persistence file for settings
@@ -38,7 +37,7 @@ Package | Purpose
 
 # Localization
 
-- Uses `intl_utils` to generate `.arb` files and localization delegates.
+- Uses `intl` to generate `.arb` files and localization delegates.
 - All strings are wrapped in `S.of(context).yourString`.
 
 # Export Tools
