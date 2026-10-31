@@ -1,7 +1,7 @@
 > [!WARNING]
 > This page is under review and may contain incorrect information.
 
-Xolmis Mobile supports internationalization (i18n) using Flutter’s `intl` package and `intl_utils`.
+Xolmis Mobile supports internationalization (i18n) using Flutter’s `flutter_localizations` and `intl`.
 
 # Supported Languages
 
@@ -11,21 +11,18 @@ Xolmis Mobile supports internationalization (i18n) using Flutter’s `intl` pack
 
 # Setup
 
-## 1. Add `intl` and `intl_utils` to `pubspec.yaml`
+## 1. Add `intl` to `pubspec.yaml`
 
 ```yaml
 dependencies:
   flutter_localizations:
     sdk: flutter
   intl: ^0.18.0
-
-dev_dependencies:
-  intl_utils: ^2.8.0
 ```
 
 ## 2. Create ARB Files
 
-Located in `lib/localization/`:
+Located in `lib/l10n/`:
 
 - `intl_en.arb`
 - `intl_pt.arb`
@@ -44,7 +41,7 @@ Each file contains key-value pairs:
 Run:
 
 ```bash
-flutter pub run intl_utils:generate
+flutter gen-l10n
 ```
 
 This creates `S.dart` with localized getters.
@@ -53,7 +50,6 @@ This creates `S.dart` with localized getters.
 
 ```dart
 Text(S.of(context).exportSuccess);
-Text(S.current.exportSuccess);
 ```
 
 # Locale Resolution
@@ -63,10 +59,10 @@ Handled in `MaterialApp`:
 ```dart
 localizationsDelegates: [
   S.delegate,
-  GlobalMaterialLocalizations.delegate,
-  GlobalWidgetsLocalizations.delegate,
+  FleatherLocalizations.delegate,
+  ...GlobalMaterialLocalizations.delegates,
 ],
-supportedLocales: S.delegate.supportedLocales,
+supportedLocales: S.supportedLocales,
 ```
 
 # Testing
